@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "name": "Ana Beatriz Souza",
+    "email": "ana.souza@exemplo.com",
+    "phone": "(31) 99812-3401",
+    "city": "Belo Horizonte",
+    "createdAt": "2026-01-14"
+  },
+  {
+    "id": 2,
+    "name": "Carlos Eduardo Lima",
+    "email": "carlos.lima@exemplo.com",
+    "phone": "(31) 98744-1022",
+    "city": "Contagem",
+    "createdAt": "2026-01-29"
+  },
+  {
+    "id": 3,
+    "name": "Mariana Ferreira",
+    "email": "mariana.ferreira@exemplo.com",
+    "phone": "(31) 99655-7810",
+    "city": "Betim",
+    "createdAt": "2026-02-11"
+  },
+  {
+    "id": 4,
+    "name": "Rafael Oliveira",
+    "email": "rafael.oliveira@exemplo.com",
+    "phone": "(31) 99120-4567",
+    "city": "Belo Horizonte",
+    "createdAt": "2026-02-25"
+  },
+  {
+    "id": 5,
+    "name": "Juliana Castro",
+    "email": "juliana.castro@exemplo.com",
+    "phone": "(31) 98833-9014",
+    "city": "Nova Lima",
+    "createdAt": "2026-03-18"
+  },
+  {
+    "id": 6,
+    "name": "Pedro Henrique Alves",
+    "email": "pedro.alves@exemplo.com",
+    "phone": "(34) 99701-2288",
+    "city": "Uberlândia",
+    "createdAt": "2026-04-02"
+  },
+  {
+    "id": 7,
+    "name": "Fernanda Ribeiro",
+    "email": "fernanda.ribeiro@exemplo.com",
+    "phone": "(32) 98816-6350",
+    "city": "Juiz de Fora",
+    "createdAt": "2026-04-20"
+  },
+  {
+    "id": 8,
+    "name": "Lucas Martins",
+    "email": "lucas.martins@exemplo.com",
+    "phone": "(31) 99478-1903",
+    "city": "Belo Horizonte",
+    "createdAt": "2026-05-08"
+  },
+  {
+    "id": 9,
+    "name": "Camila Duarte",
+    "email": "camila.duarte@exemplo.com",
+    "phone": "(31) 98590-7742",
+    "city": "Ouro Preto",
+    "createdAt": "2026-05-27"
+  },
+  {
+    "id": 10,
+    "name": "Thiago Nascimento",
+    "email": "thiago.nascimento@exemplo.com",
+    "phone": "(31) 99367-5516",
+    "city": "Sabará",
+    "createdAt": "2026-06-13"
+  },
+  {
+    "id": 11,
+    "name": "Patrícia Mendes",
+    "email": "patricia.mendes@exemplo.com",
+    "phone": "(38) 99244-8071",
+    "city": "Montes Claros",
+    "createdAt": "2026-07-06"
+  },
+  {
+    "id": 12,
+    "name": "Gustavo Barbosa",
+    "email": "gustavo.barbosa@exemplo.com",
+    "phone": "(31) 98127-3365",
+    "city": "Santa Luzia",
+    "createdAt": "2026-08-10"
+  }
+]

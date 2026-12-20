@@ -1,0 +1,433 @@
+[
+  {
+    "id": 1,
+    "clientId": 8,
+    "date": "2026-07-04",
+    "status": "delivered",
+    "items": [
+      {
+        "productId": 5,
+        "qty": 1,
+        "price": 249.0
+      }
+    ],
+    "total": 249.0
+  },
+  {
+    "id": 2,
+    "clientId": 6,
+    "date": "2026-07-11",
+    "status": "delivered",
+    "items": [
+      {
+        "productId": 6,
+        "qty": 2,
+        "price": 179.9
+      },
+      {
+        "productId": 4,
+        "qty": 2,
+        "price": 219.9
+      }
+    ],
+    "total": 799.6
+  },
+  {
+    "id": 3,
+    "clientId": 2,
+    "date": "2026-07-17",
+    "status": "canceled",
+    "items": [
+      {
+        "productId": 7,
+        "qty": 3,
+        "price": 99.9
+      },
+      {
+        "productId": 9,
+        "qty": 1,
+        "price": 549.0
+      }
+    ],
+    "total": 848.7
+  },
+  {
+    "id": 4,
+    "clientId": 9,
+    "date": "2026-07-31",
+    "status": "delivered",
+    "items": [
+      {
+        "productId": 9,
+        "qty": 1,
+        "price": 549.0
+      }
+    ],
+    "total": 549.0
+  },
+  {
+    "id": 5,
+    "clientId": 12,
+    "date": "2026-08-17",
+    "status": "delivered",
+    "items": [
+      {
+        "productId": 3,
+        "qty": 1,
+        "price": 799.0
+      },
+      {
+        "productId": 5,
+        "qty": 1,
+        "price": 249.0
+      }
+    ],
+    "total": 1048.0
+  },
+  {
+    "id": 6,
+    "clientId": 9,
+    "date": "2026-08-21",
+    "status": "delivered",
+    "items": [
+      {
+        "productId": 7,
+        "qty": 2,
+        "price": 99.9
+      },
+      {
+        "productId": 2,
+        "qty": 3,
+        "price": 129.9
+      }
+    ],
+    "total": 589.5
+  },
+  {
+    "id": 7,
+    "clientId": 10,
+    "date": "2026-08-28",
+    "status": "delivered",
+    "items": [
+      {
+        "productId": 7,
+        "qty": 3,
+        "price": 99.9
+      }
+    ],
+    "total": 299.7
+  },
+  {
+    "id": 8,
+    "clientId": 10,
+    "date": "2026-08-31",
+    "status": "delivered",
+    "items": [
+      {
+        "productId": 9,
+        "qty": 1,
+        "price": 549.0
+      },
+      {
+        "productId": 5,
+        "qty": 2,
+        "price": 249.0
+      }
+    ],
+    "total": 1047.0
+  },
+  {
+    "id": 9,
+    "clientId": 10,
+    "date": "2026-09-04",
+    "status": "canceled",
+    "items": [
+      {
+        "productId": 9,
+        "qty": 1,
+        "price": 549.0
+      },
+      {
+        "productId": 10,
+        "qty": 1,
+        "price": 69.9
+      }
+    ],
+    "total": 618.9
+  },
+  {
+    "id": 10,
+    "clientId": 9,
+    "date": "2026-09-08",
+    "status": "delivered",
+    "items": [
+      {
+        "productId": 1,
+        "qty": 3,
+        "price": 289.9
+      }
+    ],
+    "total": 869.7
+  },
+  {
+    "id": 11,
+    "clientId": 8,
+    "date": "2026-09-29",
+    "status": "canceled",
+    "items": [
+      {
+        "productId": 10,
+        "qty": 2,
+        "price": 69.9
+      }
+    ],
+    "total": 139.8
+  },
+  {
+    "id": 12,
+    "clientId": 12,
+    "date": "2026-09-29",
+    "status": "delivered",
+    "items": [
+      {
+        "productId": 2,
+        "qty": 3,
+        "price": 129.9
+      }
+    ],
+    "total": 389.7
+  },
+  {
+    "id": 13,
+    "clientId": 7,
+    "date": "2026-10-14",
+    "status": "delivered",
+    "items": [
+      {
+        "productId": 9,
+        "qty": 1,
+        "price": 549.0
+      },
+      {
+        "productId": 5,
+        "qty": 3,
+        "price": 249.0
+      }
+    ],
+    "total": 1296.0
+  },
+  {
+    "id": 14,
+    "clientId": 8,
+    "date": "2026-10-18",
+    "status": "delivered",
+    "items": [
+      {
+        "productId": 9,
+        "qty": 1,
+        "price": 549.0
+      },
+      {
+        "productId": 10,
+        "qty": 3,
+        "price": 69.9
+      }
+    ],
+    "total": 758.7
+  },
+  {
+    "id": 15,
+    "clientId": 1,
+    "date": "2026-10-20",
+    "status": "delivered",
+    "items": [
+      {
+        "productId": 7,
+        "qty": 2,
+        "price": 99.9
+      },
+      {
+        "productId": 4,
+        "qty": 2,
+        "price": 219.9
+      }
+    ],
+    "total": 639.6
+  },
+  {
+    "id": 16,
+    "clientId": 4,
+    "date": "2026-10-20",
+    "status": "delivered",
+    "items": [
+      {
+        "productId": 8,
+        "qty": 1,
+        "price": 1249.0
+      },
+      {
+        "productId": 9,
+        "qty": 1,
+        "price": 549.0
+      },
+      {
+        "productId": 10,
+        "qty": 2,
+        "price": 69.9
+      }
+    ],
+    "total": 1937.8
+  },
+  {
+    "id": 17,
+    "clientId": 8,
+    "date": "2026-11-18",
+    "status": "delivered",
+    "items": [
+      {
+        "productId": 8,
+        "qty": 1,
+        "price": 1249.0
+      },
+      {
+        "productId": 9,
+        "qty": 1,
+        "price": 549.0
+      }
+    ],
+    "total": 1798.0
+  },
+  {
+    "id": 18,
+    "clientId": 12,
+    "date": "2026-11-19",
+    "status": "shipped",
+    "items": [
+      {
+        "productId": 1,
+        "qty": 2,
+        "price": 289.9
+      },
+      {
+        "productId": 5,
+        "qty": 1,
+        "price": 249.0
+      },
+      {
+        "productId": 6,
+        "qty": 2,
+        "price": 179.9
+      }
+    ],
+    "total": 1188.6
+  },
+  {
+    "id": 19,
+    "clientId": 12,
+    "date": "2026-11-26",
+    "status": "shipped",
+    "items": [
+      {
+        "productId": 5,
+        "qty": 2,
+        "price": 249.0
+      },
+      {
+        "productId": 8,
+        "qty": 1,
+        "price": 1249.0
+      },
+      {
+        "productId": 3,
+        "qty": 1,
+        "price": 799.0
+      }
+    ],
+    "total": 2546.0
+  },
+  {
+    "id": 20,
+    "clientId": 6,
+    "date": "2026-11-27",
+    "status": "delivered",
+    "items": [
+      {
+        "productId": 5,
+        "qty": 2,
+        "price": 249.0
+      }
+    ],
+    "total": 498.0
+  },
+  {
+    "id": 21,
+    "clientId": 1,
+    "date": "2026-12-01",
+    "status": "delivered",
+    "items": [
+      {
+        "productId": 3,
+        "qty": 1,
+        "price": 799.0
+      },
+      {
+        "productId": 8,
+        "qty": 1,
+        "price": 1249.0
+      }
+    ],
+    "total": 2048.0
+  },
+  {
+    "id": 22,
+    "clientId": 10,
+    "date": "2026-12-08",
+    "status": "pending",
+    "items": [
+      {
+        "productId": 10,
+        "qty": 1,
+        "price": 69.9
+      },
+      {
+        "productId": 9,
+        "qty": 1,
+        "price": 549.0
+      }
+    ],
+    "total": 618.9
+  },
+  {
+    "id": 23,
+    "clientId": 1,
+    "date": "2026-12-15",
+    "status": "shipped",
+    "items": [
+      {
+        "productId": 2,
+        "qty": 3,
+        "price": 129.9
+      }
+    ],
+    "total": 389.7
+  },
+  {
+    "id": 24,
+    "clientId": 6,
+    "date": "2026-12-16",
+    "status": "shipped",
+    "items": [
+      {
+        "productId": 6,
+        "qty": 1,
+        "price": 179.9
+      },
+      {
+        "productId": 3,
+        "qty": 1,
+        "price": 799.0
+      }
+    ],
+    "total": 978.9
+  }
+]

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SPA Dashboard</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./src/styles/style.css" />
+    <script type="module" src="./src/scripts/main.js"></script>
+  </head>
+  <body>
+    <div id="app"><p class="boot">Carregando…</p></div>
+    <noscript><p class="boot boot--error">Este app precisa de JavaScript para funcionar.</p></noscript>
+    <script>
+      // Módulos ES e fetch não funcionam abrindo o arquivo direto (file://).
+      if (location.protocol === 'file:') {
+        document.getElementById('app').innerHTML =
+          '<div class="boot boot--error"><h1>Abra por um servidor local</h1>' +
+          '<p>Este projeto usa módulos ES e fetch, que não rodam via file://. ' +
+          'Use a extensão Live Server do VS Code ou rode <code>python -m http.server</code> na pasta do projeto.</p></div>';
+      }
+    </script>
+  </body>
+</html>

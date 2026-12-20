@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "Teclado Mecânico Compacto",
+    "sku": "TEC-001",
+    "category": "Periféricos",
+    "price": 289.9,
+    "stock": 34
+  },
+  {
+    "id": 2,
+    "name": "Mouse sem Fio Ergonômico",
+    "sku": "MOU-002",
+    "category": "Periféricos",
+    "price": 129.9,
+    "stock": 58
+  },
+  {
+    "id": 3,
+    "name": "Monitor 24\" Full HD",
+    "sku": "MON-003",
+    "category": "Monitores",
+    "price": 799.0,
+    "stock": 12
+  },
+  {
+    "id": 4,
+    "name": "Headset USB com Microfone",
+    "sku": "AUD-004",
+    "category": "Áudio",
+    "price": 219.9,
+    "stock": 7
+  },
+  {
+    "id": 5,
+    "name": "Webcam Full HD 1080p",
+    "sku": "CAM-005",
+    "category": "Vídeo",
+    "price": 249.0,
+    "stock": 21
+  },
+  {
+    "id": 6,
+    "name": "Hub USB-C 7 em 1",
+    "sku": "ACE-006",
+    "category": "Acessórios",
+    "price": 179.9,
+    "stock": 45
+  },
+  {
+    "id": 7,
+    "name": "Suporte para Notebook",
+    "sku": "ACE-007",
+    "category": "Acessórios",
+    "price": 99.9,
+    "stock": 63
+  },
+  {
+    "id": 8,
+    "name": "Cadeira de Escritório Ergonômica",
+    "sku": "MOB-008",
+    "category": "Móveis",
+    "price": 1249.0,
+    "stock": 5
+  },
+  {
+    "id": 9,
+    "name": "SSD Externo 1 TB",
+    "sku": "ARM-009",
+    "category": "Armazenamento",
+    "price": 549.0,
+    "stock": 18
+  },
+  {
+    "id": 10,
+    "name": "Mousepad Extra Grande",
+    "sku": "ACE-010",
+    "category": "Acessórios",
+    "price": 69.9,
+    "stock": 9
+  }
+]
